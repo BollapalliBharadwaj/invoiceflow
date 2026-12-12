@@ -2,11 +2,10 @@ services:
   - type: web
     name: invoiceflow-api
     runtime: node
-    plan: starter
+    plan: free
     rootDir: server
     buildCommand: npm ci
-    preDeployCommand: npm run migrate
-    startCommand: npm start
+    startCommand: npm run migrate && npm start
     healthCheckPath: /health
     envVars:
       - key: NODE_VERSION
