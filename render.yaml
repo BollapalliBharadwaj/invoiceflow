@@ -18,8 +18,34 @@ services:
         generateValue: true
       - key: DB_SSL
         value: "true"
+      # Public CA certificate for this Aiven project.
       - key: DB_SSL_CA
-        sync: false
+        value: |
+          -----BEGIN CERTIFICATE-----
+          MIIERDCCAqygAwIBAgIUZxqK6TP0ocI2xfpbkggnxQ8ioFIwDQYJKoZIhvcNAQEM
+          BQAwOjE4MDYGA1UEAwwvN2I1NTk1NjctYWYwZC00OGY1LTk3NTMtOWRmY2U3N2Qz
+          NjhmIFByb2plY3QgQ0EwHhcNMjYxMjEyMDcxMTQ5WhcNMzYxMjA5MDcxMTQ5WjA6
+          MTgwNgYDVQQDDC83YjU1OTU2Ny1hZjBkLTQ4ZjUtOTc1My05ZGZjZTc3ZDM2OGYg
+          UHJvamVjdCBDQTCCAaIwDQYJKoZIhvcNAQEBBQADggGPADCCAYoCggGBALcZI8B1
+          NvkLrOYRDhiF+mpAx8Vz1lU1BrNLTJkANRSQ8KLu0FYM16C6zB5YgHaP54vICxkn
+          bIn+wCiigBetRUPo5Vno+l26EZUPL+KIb/Io0kx/8mXuNrLHHFIc8g3u+maNjMeC
+          xJIdOlnA/VJt/v8Tj3vpSVvnguj40HTASVp9Lc6yUPzz6iQkq/bAvcb23jyUUYnB
+          VPcezG+wxp5I6eLf8qFZSJRIr0fS2CmEb8fasIdNwia2WWeTCWGchytPT0KU4ooH
+          RpW6vrHGaY0S1jt30AMwtoTEITZmbodEJRAQ5cDj8qgfk4E51qIzY0MMd7W/Ydpb
+          56NtUyDGUM7cTZsXzXrYorWHb6ZT4Ja6K5mspZpH67L/Lf2P7Wtyuz7qdzU4jrBb
+          ZnasilsT3YfUlZfXxQGmsu/zQpKokOTAjd3Q+UprWQZKlSJ/8qGKyd5kbe9d140k
+          rzqPjF5JzAfLHIijw138kzuTH0rW+h47Mb5c3NYw3r+BZqzLO/O/+1xKpwIDAQAB
+          o0IwQDAdBgNVHQ4EFgQUzFhdxUgmhKp7lkjd1IGg3bR0qdAwEgYDVR0TAQH/BAgw
+          BgEB/wIBADALBgNVHQ8EBAMCAQYwDQYJKoZIhvcNAQEMBQADggGBADO4gc5cyZun
+          gaKDfeLfc+hvEHmMC2UoRpVKfv+pIPl4pqAHhx+LmJhLo0Alc4psM/XCXRuoDF8P
+          X26HZ+yIN3Dey/IWLVZCMjyrdAOz7xBgTUiPVF8zUMbVOiEEaoq7o40o/v2AK90z
+          kB5xD/+lvKh4DhjGx1M57vL4qggyFvGY5NdMC9xosWLQtgHX7boJe3iMbXd37+Yo
+          XKb+ODO+aiMhdOl0sesd3RFBMM5pJmzx/8XW3dx7gWFkOMZ5wwESW1yz7qwZhKRM
+          qvyCPTTBPpQpcFq99xiefrYA8JMa87cG2XOIGmYYHpS6NP0+6CDKjiiiNFkw2Wi/
+          71/1Tyi1OxJPivcgRxKkm/1FQvZGu1mOA/s+N7bixfbGLswuuNwcWKjNn1aSznS0
+          t7/+aS9/EZ0J3Q9CKZ6F/yWX8gUv/NjBnfGNs6Xv74Vw5yzj8S9VRFmCQ+fFcXyI
+          HIuMW4M01fDKfdpEym2NDh6QoYfa8/yta2R+SM0kzYOHACahwDfmOw==
+          -----END CERTIFICATE-----
       - key: DB_HOST
         sync: false
       - key: DB_PORT
